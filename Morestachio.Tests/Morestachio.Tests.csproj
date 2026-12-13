@@ -24,7 +24,7 @@
 	</ItemGroup>
 
 	<ItemGroup Condition="'$(IsValueTask)' == 'Enabled'">
-		<PackageReference Include="System.Text.Json" Version="10.0.3" />
+		<PackageReference Include="System.Text.Json" Version="10.0.16" />
 		<ProjectReference Include="..\Morestachio.System.Text.Json\Morestachio.System.Text.Json.csproj" />
 	</ItemGroup>
 
